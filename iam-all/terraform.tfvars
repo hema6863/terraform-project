@@ -1,0 +1,5 @@
+aws_region = "ap-south-1"
+user1      = "stak"
+user2      = "thor"
+user3      = "loki"
+path       = "/developer/"

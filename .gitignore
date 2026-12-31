@@ -1,0 +1,24 @@
+# Terraform directories
+**/.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+
+
+# SSH private keys
+*.pem
+*.ppk
+*.key
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Terraform CLI configuration
+.terraformrc
+terraform.rc
+
+# Backup files
+*.backup
